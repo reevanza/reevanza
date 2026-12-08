@@ -46,6 +46,3 @@ Focusing on **LLMs · RAG · MCP · NLP · Medical Computer Vision**
 * **Lung Cytology Image Synthesis (Thesis & ICoAILO 2026)** — *Synthesis of Lung Cytology Images Using Pix2Pix Conditional Generative Adversarial Networks for Potential Use in Medical Education*, utilizing **patient-grouped splitting** to prevent data leakage.
 * **Mental Health Text Classification (IndoBERT)** — Fine-tuned **IndoBERT** achieving **92.74% weighted F1** on Indonesian mental health text classification, deployed in a cross-platform application.
 * **LLM Problem Generator (Research Internship)** — Built a **vLLM**-based question generation pipeline generating **1,000+ validated questions in one month** with **~90% accuracy**.
-
---
-</div>
