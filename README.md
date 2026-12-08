@@ -1,27 +1,39 @@
-### Hi, I'm Reevanza Abel Desta Arifin 👋
+<div align="center">
 
-Final-year Informatics undergraduate at **Telkom University** (graduating early 2027), focusing on **AI Engineering, Large Language Models (LLM), Retrieval-Augmented Generation (RAG), NLP, and Medical Computer Vision**.
+### Reevanza Abel Desta Arifin
 
----
+**AI Engineer** · Final-Year Informatics Student @ **Telkom University** (Graduating Early 2027)  
+Focusing on **LLMs · RAG · MCP · NLP · Medical Computer Vision**
 
-### Featured Projects & Research
+<br>
 
-- **[AI-UMKM](https://github.com/reevanza/AI-UMKM)** — Bookkeeping and financial Q&A assistant for MSMEs powered by **RAG**, **Model Context Protocol (MCP)** tool integration, **FastAPI**, **Pydantic**, and **SQLite**, validated with automated **Pytest** suites.
-- **Lung Cytology Image Synthesis (Thesis & ICoAILO 2026 Paper)** — *Synthesis of Lung Cytology Images Using Pix2Pix Conditional Generative Adversarial Networks for Potential Use in Medical Education*. Built a Pix2Pix cGAN pipeline with strict **patient-grouped splitting** to prevent data leakage. *(Preprint / code link if public)*
-- **Mental Health Text Classification (IndoBERT)** — Fine-tuned **IndoBERT** on Indonesian mental health text classification achieving **92.74% weighted F1**, integrated into a cross-platform application.
-- **LLM Problem Generator (Research Internship)** — Built an automated question-generation pipeline using **vLLM**, producing **1,000+ validated questions in one month** with **~90% accuracy**.
+`Email` reevanzaa.com · `LinkedIn` [linkedin.com/in/reevanzaa](https://www.linkedin.com/in/reevanzaa) · `GitHub` [github.com/reevanza](https://github.com/reevanza)
 
----
-
-### Technical Stack
-
-- **AI / ML & LLM:** PyTorch, Hugging Face Transformers (IndoBERT), vLLM, RAG, Model Context Protocol (MCP), Pix2Pix cGAN, OpenCV
-- **Backend & Data:** Python, FastAPI, Uvicorn, Pydantic, SQLite, Pytest
-- **Tools:** Git, GitHub, Docker, Linux / Windows
+</div>
 
 ---
 
-### Contact
+### Highlights & Experience
 
-- **Email:** `email-kamu@domain.com`
-- **LinkedIn:** `https://www.linkedin.com/in/username-kamu`
+* **AI-UMKM** — Bookkeeping and financial Q&A assistant for MSMEs built with **RAG**, **MCP** tool integration, **FastAPI**, **Pydantic**, and **SQLite**, verified with **Pytest**.
+* **Lung Cytology Image Synthesis (Thesis & ICoAILO 2026)** — *Synthesis of Lung Cytology Images Using Pix2Pix Conditional Generative Adversarial Networks for Potential Use in Medical Education*, using **patient-grouped splitting** to prevent data leakage.
+* **Mental Health Text Classification** — Fine-tuned **IndoBERT** achieving **92.74% weighted F1** for Indonesian mental health text classification across a cross-platform app.
+* **LLM Problem Generator (Research Internship)** — Built a **vLLM**-based question generation pipeline producing **1,000+ items in one month** with **~90% accuracy**.
+
+---
+
+### Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **AI / ML & LLM** | PyTorch, Hugging Face Transformers (IndoBERT), vLLM, RAG, MCP, Pix2Pix cGAN, OpenCV |
+| **Backend & Testing** | Python, FastAPI, Uvicorn, Pydantic, SQLite, Pytest |
+| **Tools & Workflow** | Git, GitHub, Docker, Linux / Windows |
+
+---
+
+### Featured Repositories
+
+* **[AI-UMKM](https://github.com/reevanza/AI-UMKM)** — RAG + MCP financial Q&A & bookkeeping backend for MSMEs.
+* **Lung Cytology Pix2Pix cGAN** — Medical image synthesis research & ICoAILO 2026 paper artifacts.
+* **IndoBERT Mental Health Classifier** — Fine-tuned NLP model & application workflow.
