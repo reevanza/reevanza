@@ -47,11 +47,5 @@ Focusing on **LLMs · RAG · MCP · NLP · Medical Computer Vision**
 * **Mental Health Text Classification (IndoBERT)** — Fine-tuned **IndoBERT** achieving **92.74% weighted F1** on Indonesian mental health text classification, deployed in a cross-platform application.
 * **LLM Problem Generator (Research Internship)** — Built a **vLLM**-based question generation pipeline generating **1,000+ validated questions in one month** with **~90% accuracy**.
 
----
-
-### GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=reevanza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&icon_color=7DCFFF&text_color=A9B1D6" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=reevanza&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&text_color=A9B1D6" height="165" alt="Top Languages" />
+--
 </div>
